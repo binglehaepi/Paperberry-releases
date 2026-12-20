@@ -8,6 +8,10 @@
 
 [Paperberry 0.1.0 APK 다운로드 · 77 KB](https://github.com/binglehaepi/Paperberry-releases/releases/download/v0.1.0/Paperberry-0.1.0.apk)
 
+![설치 안내. 블랙베리 브라우저에서 digiary.shop/bb를 열고 APK 다운로드를 누른 뒤 파일 관리자에서 설치하세요.](guide/download.png)
+
+![첫 사진 일기 쓰기. 달력 날짜와 연필을 누르고 촬영이나 앨범으로 사진을 넣은 뒤 글을 쓰고 완료를 누르세요.](guide/diary.png)
+
 ### 설치와 업데이트
 
 1. Q20 파일 관리자에서 다운로드한 APK를 열어 설치합니다. 기기에서 다운로드하기 어려우면 PC에서 APK를 받아 USB나 SD카드로 복사하세요.
