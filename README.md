@@ -1,10 +1,14 @@
 # Paperberry
 
+**한국어** · [English guide with pictures](README.en.md) · [Download for BlackBerry](https://digiary.shop/bb/en/)
+
 *A little diary for BlackBerry.*
 
 BlackBerry Classic(Q20)을 위한 무료 사진 일기입니다. 인터넷 연결이나 회원가입 없이 달력에서 날짜를 골라 사진과 글을 남길 수 있어요.
 
-**[블랙베리에서 바로 받기](https://digiary.shop/bb)** · [GitHub에서 0.4.0 APK 받기 · 3.9 MB](https://github.com/binglehaepi/Paperberry-releases/releases/download/v0.4.0/Paperberry-0.4.0.apk) · [버전별 안내](https://github.com/binglehaepi/Paperberry-releases/releases)
+**[블랙베리에서 바로 받기](https://digiary.shop/bb/ko/)** · [GitHub에서 0.4.0 APK 받기 · 3.9 MB](https://github.com/binglehaepi/Paperberry-releases/releases/download/v0.4.0/Paperberry-0.4.0.apk) · [버전별 안내](https://github.com/binglehaepi/Paperberry-releases/releases)
+
+[다운로드 페이지](https://digiary.shop/bb) 오른쪽 위 지구본에서 10개 언어 중 하나를 고를 수 있어요. 앱 화면은 한국어로 제공됩니다.
 
 > **업데이트 전** 달력의 **⋯ → 백업·복원 → 지금 백업**을 누르세요. 만든 ZIP을 PC 등 안전한 곳에도 복사하고 **기존 앱을 그대로 둔 채** 새 APK를 열어 주세요. 앱을 지우면 내부 기록이 사라져요. 구버전에서는 새 저장 형식과 백업을 읽을 수 없어요.
 
