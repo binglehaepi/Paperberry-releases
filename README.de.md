@@ -8,25 +8,25 @@
 **Ein Fototagebuch für dein BlackBerry Classic (Q20)**  
 Halte einen Moment mit einem Foto und ein paar Zeilen fest, ganz ohne Internet oder Anmeldung.
 
-**[APK herunterladen](https://digiary.shop/bb/de/)** · v0.4.0 · 3,9 MB · Kostenlos · App auf Koreanisch
+**[APK herunterladen](https://digiary.shop/bb/de/)** · v0.6.1 · 4,0 MB · Kostenlos · App in 10 Sprachen
 
-[APK von GitHub](https://github.com/binglehaepi/Paperberry-releases/releases/download/v0.4.0/Paperberry-0.4.0.apk) · [Versionen auf GitHub](https://github.com/binglehaepi/Paperberry-releases/releases)
+[APK von GitHub](https://github.com/binglehaepi/Paperberry-releases/releases/download/v0.6.1/Beriary-0.6.1.apk) · [Versionen auf GitHub](https://github.com/binglehaepi/Paperberry-releases/releases)
 
 > **Vor dem Update sichern**  
-> Tippe im Kalender auf **⋯ → 달력 → 백업·복원 → 지금 백업** (⋯ → Kalender → Sicherung → Jetzt sichern) und kopiere die ZIP-Datei auf deinen Computer. Öffne die neue APK, ohne die App vorher zu löschen. Sonst gehen deine Einträge verloren. Ältere Versionen können neue Einträge und Sicherungen nicht öffnen.
+> Tippe im Kalender auf **⋯ → Kalender → Sicherung → Jetzt sichern** und kopiere die ZIP-Datei auf deinen Computer. Öffne die neue APK, ohne die App zu deinstallieren. Bewahre die bisherige ZIP-Datei auf. Nach der Umstellung auf DB 6 können Apps mit DB 5 oder älter das Tagebuch und neue Sicherungen nicht mehr öffnen.
 
 ## 01　Beriary installieren
 
-Tippe auf „APK herunterladen“. Öffne danach `Paperberry-0.4.0.apk` im Dateimanager und tippe auf „Installieren“. Klappt der Download auf dem BlackBerry nicht? Lade die APK am Computer herunter und kopiere sie per USB oder SD-Karte auf dein Handy.
+Tippe auf „APK herunterladen“. Öffne danach `Beriary-0.6.1.apk` im Dateimanager und tippe auf „Installieren“. Klappt der Download auf dem BlackBerry nicht? Lade die APK am Computer herunter und kopiere sie per USB oder SD-Karte auf dein Handy.
 
-Version 0.4.0 erscheint nach der Installation als Paperberry mit dem grünen Symbol.
+Tippe im Kalender auf ⋯ und dann auf die Weltkugel. Wähle deine Sprache und tippe auf **Fertig**.
 
 ![Beriary installieren](guide/download-de.png)
 
 ## 02　Dein erster Eintrag
 
-1. Wische im Kalender nach links oder rechts, um den Monat zu wechseln. Tippe auf ein Datum oder auf **오늘** (Heute) und dann auf den Stift.
-2. Schreib ein paar Zeilen. Über **+ 미디어** (+ Medien) kannst du ein Foto, ein GIF oder ein Video hinzufügen. Tippe zum Speichern auf **✓ 완료** (✓ Fertig).
+1. Wische im Kalender nach links oder rechts, um den Monat zu wechseln. Tippe auf ein Datum oder auf **Heute** und dann auf den Stift.
+2. Schreib ein paar Zeilen. Über **+ Medien** kannst du ein Foto, ein GIF oder ein Video hinzufügen. Tippe zum Speichern auf **✓ Fertig**.
 3. Tippe beim Lesen zweimal auf den Eintrag, um die untere Leiste ein- oder auszublenden. Wische nach links oder rechts, um durch deine Einträge zu blättern.
 
 ![Dein erster Eintrag](guide/diary-de.png)
@@ -35,19 +35,29 @@ Version 0.4.0 erscheint nach der Installation als Paperberry mit dem grünen Sym
 
 Über ⋯ im Kalender kannst du für jeden Monat Farben, Verläufe und Muster kombinieren. Tippe unten im Eintrag auf das Buch, um Schrift und Titelbild zu wählen.
 
-Im Tab „Tagebuch“ kannst du über **대표사진** (Titelbild) ein eigenes Foto nur für den Kalender wählen. Auf unterstützten Geräten laufen Videos und GIFs beim Lesen in einer lautlosen Schleife.
+Im Tab „Tagebuch“ kannst du über **Titelbild** ein eigenes Foto nur für den Kalender wählen. Auf unterstützten Geräten laufen Videos und GIFs beim Lesen in einer lautlosen Schleife.
+
+Bei einer Neuinstallation ist die Farbe **Himmel** eingestellt und Muster sind ausgeschaltet. Unter **Verlauf** → **Einfarbig** kannst du im Kalender und im Tagebuch Stärke und Reichweite der Farbe für den oberen und unteren Rand getrennt einstellen.
+
+Entferne im Kalender die einfarbige Fläche und das Muster. Wähle den Verlauf **Vorlagen → Blauer Mond**, stelle die Stärke auf 30 % und tippe auf **Anwenden**. Wähle unter „Anzeige“ die Akzentfarbe „Himmel“, die App-Schrift „Gowun“ (Gowun Batang) und Englisch für Tag und Datum. Wähle „Punkte“ für Einträge und Sonntag als Wochenstart. Tippe auf **Fertig**.
+
+![Blauer Mond 30% · Himmel](guide/theme.png)
 
 ## 04　Fotos und Videos empfangen
 
-Verbinde beide Handys mit demselben vertrauenswürdigen privaten WLAN. Tippe im BlackBerry-Kalender auf **⋯ → 달력 → 사진·동영상 받기 → 받기 시작** (⋯ → Kalender → Medien empfangen → Empfang starten). Scanne mit dem anderen Handy den QR-Code oder gib die angezeigte Adresse und den Verbindungscode ein. Sende die Dateien und lass beide Seiten geöffnet, bis alles übertragen ist. Tippe auf **받기 종료** (Empfang beenden). Die Dateien liegen unter Downloads/Paperberry/Inbox.
+Verbinde beide Handys mit demselben vertrauenswürdigen privaten WLAN. Tippe im BlackBerry-Kalender auf **⋯ → Kalender → Medien empfangen → Empfang starten**. Scanne mit dem anderen Handy den QR-Code oder gib die angezeigte Adresse und den Verbindungscode ein. Sende die Dateien und lass beide Seiten geöffnet, bis alles übertragen ist. Tippe auf **Empfang beenden**. Die Dateien liegen unter Downloads/Paperberry/Inbox.
 
-> Die Übertragung ist unverschlüsselt. Im Eingangsordner bleibt eine Kopie, die Standortdaten oder Ton enthalten kann. Nutze für vertrauliche Dateien USB.
+Bei MOV-Dateien ist **MOV in MP4 ohne Ton umwandeln** voreingestellt. Unterstützte Browser senden eine H.264-Kopie. Das Original bleibt unverändert und wird bei einem Fehler nicht automatisch gesendet. Schalte die Option aus, um das Original zu senden.
+
+Tippe beim Bearbeiten auf **Video**. Tippe unter **Per WLAN empfangene Videos** auf ein MP4- oder MOV-Vorschaubild und dann auf **Anhängen**. Für andere Ordner gibt es **Auf dem Gerät auswählen**. Pro Video sind bis zu 128 MiB möglich. Speichere mit **✓ Fertig**.
+
+> Die Übertragung ist unverschlüsselt. Nutze für vertrauliche Dateien USB. Dateien in der Inbox können Standortdaten oder Ton enthalten. Sichere nicht angehängte Dateien separat. Sie fehlen in der ZIP-Datei.
 
 ## 05　Dein Tagebuch schützen
 
 Dein Tagebuch bleibt auf dem Gerät. Beriary lädt es auf keinen Server hoch. Aktiviere die Bildschirmsperre. Die ZIP-Datei enthält deine Einträge, Medien, Entwürfe und Einstellungen und ist unverschlüsselt. Bewahre sie sicher auf und gib sie nicht weiter.
 
-Aktiviere das Auto-Backup oder speichere die ZIP-Datei unter „Downloads“. Falls du nicht direkt auf die SD-Karte schreiben kannst, kopiere die Datei von dort auf die Karte. Erstelle vor dem Wiederherstellen eine weitere Sicherung. Prüfe die gewählte ZIP-Datei im Sicherungsmenü mit **백업 검사·복원** (Prüfen & Wiederherstellen). Lösche nie das Original.
+Aktiviere das Auto-Backup oder speichere die ZIP-Datei unter „Downloads“. Falls du nicht direkt auf die SD-Karte schreiben kannst, kopiere die Datei von dort auf die Karte. Erstelle vor dem Wiederherstellen eine weitere Sicherung. Prüfe die gewählte ZIP-Datei im Sicherungsmenü mit **Prüfen & Wiederherstellen**. Lösche nie das Original.
 
 Beriary nutzt die Kamera zum Fotografieren, den Dateizugriff zum Auswählen, Empfangen und Sichern von Dateien und den Netzwerkzugriff für die Übertragung zwischen Geräten.
 
@@ -55,9 +65,9 @@ Beriary nutzt die Kamera zum Fotografieren, den Dateizugriff zum Auswählen, Emp
 
 Der Test auf einem echten Q20 steht noch aus. Dateizugriff und Videowiedergabe können je nach Gerät und BB10-Version variieren.
 
-[Paperberry-0.4.0.apk · SHA-256](https://github.com/binglehaepi/Paperberry-releases/releases/download/v0.4.0/Paperberry-0.4.0.apk.sha256)
+[Beriary-0.6.1.apk · SHA-256](https://github.com/binglehaepi/Paperberry-releases/releases/download/v0.6.1/Beriary-0.6.1.apk.sha256)
 
-`2270B190F6AABF109EEEEF6C3BEED12AB8EFB3907DD1F235BF8712AE038CDD1B`
+`4D6F647F26337AE161FBE6A7705080DEC9E61863AA76A21FA61BCFED1004CB5A`
 
 ---
 
